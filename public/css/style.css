@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  background-color: #eef2f7;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #005f99;
+  color: #ffffff;
+  text-align: center;
+  padding: 24px 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: 0.5px;
+}
+
+.content {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.biography,
+.achievements {
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.biography:hover,
+.achievements:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+.biography img {
+  display: block;
+  margin: 0 auto 16px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.biography h2,
+.achievements h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #005f99;
+  font-size: 1.5rem;
+}
+
+.biography p {
+  margin: 0;
+  font-size: 1.05rem;
+  text-align: justify;
+}
+
+.achievements ul {
+  margin: 0;
+  padding-left: 24px;
+}
+
+.achievements li {
+  margin-bottom: 10px;
+  font-size: 1.05rem;
+}
+
+.achievements li:last-child {
+  margin-bottom: 0;
+}
+
+footer {
+  background-color: #2c3e50;
+  color: #ffffff;
+  text-align: center;
+  padding: 16px 20px;
+  margin-top: 40px;
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.95rem;
+}
